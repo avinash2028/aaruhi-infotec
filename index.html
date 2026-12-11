@@ -3,160 +3,752 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
-  <title>Aaruhi Informatics — CCTV Solutions</title>
-  <meta name="description" content="Aaruhi Informatics — CCTV cameras, installation, and maintenance. Request a quote or schedule a site survey." />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <title>Aaruhi Informatics — CCTV Cameras, Installation &amp; Maintenance in New Delhi</title>
+  <meta name="description" content="Aaruhi Informatics, New Delhi: CCTV cameras (dome, bullet, PTZ, Wi-Fi), NVR/DVR recorders, hard-disk storage, PoE switches and accessories from Hikvision, Dahua, CP Plus, Axis and Sony — with professional installation and AMC." />
+  <meta name="theme-color" content="#050b1a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050b1a'/%3E%3Ccircle cx='32' cy='32' r='14' fill='none' stroke='%2338bdf8' stroke-width='6'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%23fff'/%3E%3C/svg%3E">
   <style>
-    :root{--bg:#ffffff; --muted:#374151; --accent:#0b74de; --maxw:1200px; --pad:20px; --header-h:68px;}
-    *{box-sizing:border-box} html,body{height:100%}
-    body{font-family:'Poppins',system-ui,-apple-system,Segoe UI,Roboto,Arial;margin:0;background:var(--bg);color:#0b1730;-webkit-font-smoothing:antialiased;padding-top:var(--header-h);}
+    :root{
+      --bg-dark:#050b1a; --navy:#0a1630; --navy-2:#101f45; --ink:#0b1220; --text:#3b4659; --muted:#6b7689;
+      --line:#e5e9f0; --soft:#f4f6fa; --accent:#1677ff; --accent-2:#38bdf8; --glow:rgba(56,189,248,.35); --ok:#16a34a;
+      --radius:20px; --maxw:1240px; --header-h:76px;
+      --shadow:0 18px 50px rgba(11,18,32,.10); --shadow-lg:0 30px 80px rgba(5,11,26,.28);
+      --font-head:'Sora',system-ui,sans-serif; --font-body:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + 8px)}
+    body{margin:0;font-family:var(--font-body);color:var(--text);background:#fff;-webkit-font-smoothing:antialiased;line-height:1.65;font-size:16px}
+    img{max-width:100%;display:block}
     a{color:var(--accent);text-decoration:none}
-    .wrap{max-width:var(--maxw);margin:0 auto;padding:var(--pad)}
-    header{height:var(--header-h);position:fixed;left:0;right:0;top:0;z-index:50;background:linear-gradient(180deg,rgba(255,255,255,0.95),rgba(255,255,255,0.85));backdrop-filter:blur(6px);display:flex;align-items:center}
-    .nav{display:flex;align-items:center;justify-content:space-between;width:100%;padding:0 8px}
-    .brand{display:flex;gap:12px;align-items:center}
-    .logo{width:44px;height:44px;border-radius:8px;background:linear-gradient(135deg,var(--accent),#075fbf);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800}
-    .nav-links{display:flex;gap:10px;align-items:center}
-    .nav-links a{margin-left:12px;color:#0f172a;font-weight:600;padding:8px 10px;border-radius:8px}
-    .hamburger{display:none;background:transparent;border:0;font-size:22px;padding:8px;cursor:pointer}
-    .mobile-menu{display:none;position:absolute;top:var(--header-h);right:12px;background:#fff;border-radius:10px;box-shadow:0 12px 48px rgba(2,6,23,0.16);padding:8px;z-index:60}
-    .mobile-menu a{display:block;padding:8px 12px;color:#0f172a;border-radius:8px}
-    .hero{position:relative;min-height:72vh;display:flex;align-items:center;justify-content:center;overflow:hidden}
-    .hero__bg{position:absolute;inset:0;overflow:hidden;will-change:transform,opacity}
-    .hero__bg img{width:100%;height:100%;object-fit:cover;display:block}
-    .hero__overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(3,7,18,0.45),rgba(3,7,18,0.30));mix-blend-mode:multiply;pointer-events:none}
-    .hero-content{position:relative;z-index:3;text-align:center;padding:28px;max-width:980px}
-    .hero-content h2{color:#fff;font-size:42px;line-height:1.06;margin-bottom:12px;font-weight:800}
-    .hero-content p{color:#eef2f7;font-size:17px;line-height:1.6;margin-bottom:16px}
-    .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-    .btn{padding:12px 18px;border-radius:12px;border:0;cursor:pointer;font-weight:700;font-size:15px}
-    .btn-primary{background:var(--accent);color:#fff}
-    .btn-ghost{background:transparent;border:1px solid rgba(255,255,255,0.85);color:#fff}
-    main{padding:36px 0 80px}
-    section{padding:48px 0;border-top:6px solid #f3f4f6}
-    .brands{display:flex;gap:22px;flex-wrap:wrap;justify-content:center;align-items:center}
-    .brand-pill{background:#fff;padding:18px;border-radius:14px;box-shadow:0 10px 30px rgba(11,20,40,0.06);display:flex;align-items:center;justify-content:center;min-width:160px;height:88px;transition:transform .18s}
-    .brand-pill img{max-height:64px;max-width:160px;object-fit:contain}
-    .about-card{background:#fff;padding:26px;border-radius:14px;box-shadow:0 18px 60px rgba(11,20,40,0.04)}
-    .contact-grid{display:grid;grid-template-columns:1fr 380px;gap:20px}
-    form .row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-    input,textarea{width:100%;padding:12px;border-radius:10px;border:1px solid #d1d5db;background:#fff;font-size:14px}
-    textarea{min-height:140px;resize:vertical}
-    footer{background:#071230;color:#fff;padding:36px 0;margin-top:36px}
-    footer .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
-    @media (max-width:980px){
-      :root{--pad:16px}
-      .nav-links{display:none}
-      .hamburger{display:block}
-      .mobile-menu{right:8px}
-      .hero{min-height:64vh}
-      .hero-content h2{font-size:28px}
-      .hero-content p{font-size:15px;max-width:92%}
-      .contact-grid{grid-template-columns:1fr;align-items:stretch}
-      .contact-grid aside, .contact-grid form{width:100%}
-      form .row{grid-template-columns:1fr 1fr}
-      .brand-pill{min-width:120px;height:72px}
+    h1,h2,h3,h4{font-family:var(--font-head);color:var(--ink);line-height:1.12;margin:0 0 .5em;letter-spacing:-.025em;font-weight:700}
+    p{margin:0 0 1em}
+    h1,h2{text-wrap:balance}
+    .wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+    .eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--font-head);font-size:12.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+    .eyebrow::before{content:"";width:22px;height:2px;background:linear-gradient(90deg,var(--accent),var(--accent-2));border-radius:2px}
+    .section{padding:120px 0;position:relative}
+    .section--soft{background:var(--soft)}
+    .section-head{max-width:700px;margin-bottom:56px}
+    .section-head.center{margin-left:auto;margin-right:auto;text-align:center}
+    .section-head.center .eyebrow::after{content:"";width:22px;height:2px;background:linear-gradient(90deg,var(--accent-2),var(--accent));border-radius:2px}
+    .section-head h2{font-size:clamp(30px,3.8vw,46px);margin-top:14px}
+    .section-head p{font-size:18px;color:var(--muted);margin:0}
+    .head-row{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:56px}
+    .head-row .section-head{margin:0}
+
+    /* Buttons */
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 26px;border-radius:999px;border:1px solid transparent;font:inherit;font-weight:600;font-size:15px;cursor:pointer;transition:transform .2s,background .2s,box-shadow .2s,border-color .2s,color .2s;white-space:nowrap}
+    .btn:hover{transform:translateY(-2px)}
+    .btn svg{width:18px;height:18px;flex:none;transition:transform .2s}
+    .btn:hover svg.arr{transform:translateX(3px)}
+    .btn-primary{background:linear-gradient(135deg,#1677ff,#0a5ce0);color:#fff;box-shadow:0 10px 30px rgba(22,119,255,.35)}
+    .btn-primary:hover{box-shadow:0 14px 40px rgba(22,119,255,.45)}
+    .btn-glass{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.22);color:#fff;backdrop-filter:blur(8px)}
+    .btn-glass:hover{background:rgba(255,255,255,.16)}
+    .btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+    .btn-ghost:hover{border-color:#c9d2df}
+    .btn-wa{background:#25d366;color:#04321a}
+    .btn-sm{padding:10px 18px;font-size:14px}
+
+    /* Header */
+    header.site{position:fixed;left:0;right:0;top:0;z-index:50;transition:background .3s,box-shadow .3s,border-color .3s;border-bottom:1px solid rgba(255,255,255,.08)}
+    header.site.scrolled{background:rgba(5,11,26,.86);backdrop-filter:saturate(160%) blur(14px);box-shadow:0 10px 30px rgba(0,0,0,.25)}
+    .nav{display:flex;align-items:center;justify-content:space-between;height:var(--header-h);gap:20px}
+    .brand{display:flex;align-items:center;gap:12px;color:#fff}
+    .logo{width:44px;height:44px;border-radius:13px;background:linear-gradient(135deg,#13285a,#0a1630);border:1px solid rgba(125,211,252,.25);display:grid;place-items:center;flex:none;box-shadow:0 0 24px rgba(56,189,248,.18)}
+    .logo svg{width:24px;height:24px}
+    .brand-name{font-family:var(--font-head);font-weight:700;font-size:17px;line-height:1.1;letter-spacing:-.01em;color:#fff}
+    .brand-tag{font-size:11.5px;color:#8fa0bd;font-weight:500;letter-spacing:.04em}
+    .nav-links{display:flex;align-items:center;gap:2px}
+    .nav-links a{color:#d5deec;font-weight:500;font-size:15px;padding:8px 14px;border-radius:999px;transition:color .2s,background .2s}
+    .nav-links a:hover{color:#fff;background:rgba(255,255,255,.08)}
+    .nav-cta{display:flex;align-items:center;gap:12px}
+    .nav-phone{display:flex;align-items:center;gap:10px;color:#fff;font-weight:600;font-size:14px}
+    .nav-phone .ic{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:rgba(56,189,248,.14);color:var(--accent-2)}
+    .nav-phone .ic svg{width:16px;height:16px}
+    .nav-phone small{display:block;font-size:11px;color:#8fa0bd;font-weight:500;line-height:1}
+    .hamburger{display:none;width:46px;height:46px;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);color:#fff;cursor:pointer;place-items:center}
+    .hamburger svg{width:22px;height:22px}
+    .mobile-menu{display:none;background:var(--bg-dark);border-top:1px solid rgba(255,255,255,.08);padding:8px 28px 22px}
+    .mobile-menu.open{display:block}
+    .mobile-menu a{display:block;padding:14px 2px;color:#e2e8f0;font-weight:500;border-bottom:1px solid rgba(255,255,255,.06)}
+    .mobile-menu a.btn{display:flex;width:100%;margin-top:16px;border-bottom:0;color:#fff}
+
+    /* Hero */
+    .hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--bg-dark)}
+    .hero__bg{position:absolute;inset:0}
+    .hero__bg img{width:100%;height:100%;object-fit:cover;object-position:30% 50%;transform:scaleX(-1) scale(1.04);animation:heroZoom 18s ease-out forwards}
+    @keyframes heroZoom{to{transform:scaleX(-1) scale(1)}}
+    .hero__bg::after{content:"";position:absolute;inset:0;background:
+      radial-gradient(80% 60% at 85% 40%,rgba(22,119,255,.10),transparent 60%),
+      linear-gradient(90deg,rgba(5,11,26,.96) 0%,rgba(5,11,26,.84) 38%,rgba(5,11,26,.35) 70%,rgba(5,11,26,.25) 100%),
+      linear-gradient(0deg,rgba(5,11,26,.9) 0%,transparent 30%)}
+    .hero .grid-lines{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:64px 64px;mask-image:linear-gradient(90deg,#000 0%,transparent 60%);pointer-events:none}
+    .hero .wrap{position:relative;padding-top:calc(var(--header-h) + 60px);padding-bottom:120px;width:100%}
+    .hero-content{max-width:680px}
+    .pill{display:inline-flex;align-items:center;gap:10px;padding:7px 16px 7px 8px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);font-size:13px;font-weight:500;color:#d5deec;margin-bottom:28px;backdrop-filter:blur(6px)}
+    .pill .dot{display:inline-flex;align-items:center;gap:6px;background:rgba(239,68,68,.16);color:#fca5a5;padding:3px 10px;border-radius:999px;font-weight:600;font-size:11.5px;letter-spacing:.08em}
+    .pill .dot i{width:7px;height:7px;border-radius:50%;background:#ef4444;animation:pulse 1.6s infinite}
+    .hero h1{color:#fff;font-size:clamp(38px,5.8vw,70px);font-weight:700;letter-spacing:-.035em;margin-bottom:24px;line-height:1.04}
+    .hero h1 em{font-style:normal;background:linear-gradient(90deg,#7dd3fc 0%,#38bdf8 40%,#60a5fa 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero p.lead{font-size:19px;color:#b8c4d8;max-width:580px;margin-bottom:38px;line-height:1.7}
+    .hero .cta{display:flex;gap:14px;flex-wrap:wrap}
+    .hero-stats{display:grid;grid-template-columns:repeat(3,auto);gap:0;margin-top:64px;max-width:620px;border-top:1px solid rgba(255,255,255,.12);padding-top:30px}
+    .hero-stats div{padding-right:36px;margin-right:36px;border-right:1px solid rgba(255,255,255,.12)}
+    .hero-stats div:last-child{border:0;margin:0;padding:0}
+    .hero-stats b{display:block;font-family:var(--font-head);font-size:26px;color:#fff;font-weight:700;letter-spacing:-.02em}
+    .hero-stats span{font-size:13.5px;color:#93a3bf}
+    .scroll-cue{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);width:26px;height:42px;border:2px solid rgba(255,255,255,.3);border-radius:14px}
+    .scroll-cue::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:#fff;animation:cue 1.8s infinite}
+    @keyframes cue{0%{opacity:0;transform:translateY(0)}40%{opacity:1}100%{opacity:0;transform:translateY(12px)}}
+    @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(239,68,68,.6)}70%{box-shadow:0 0 0 8px rgba(239,68,68,0)}100%{box-shadow:0 0 0 0 rgba(239,68,68,0)}}
+
+    /* Brand marquee */
+    .brands{padding:56px 0;background:#fff;border-bottom:1px solid var(--line)}
+    .brands-inner{display:flex;align-items:center;gap:48px}
+    .brands-label{flex:none;font-family:var(--font-head);font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);line-height:1.5;max-width:150px}
+    .marquee{flex:1;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+    .marquee-track{display:flex;gap:72px;align-items:center;width:max-content;animation:marquee 32s linear infinite}
+    .marquee:hover .marquee-track{animation-play-state:paused}
+    .marquee img{height:40px;width:auto;max-width:150px;object-fit:contain;filter:grayscale(1);opacity:.6;transition:filter .3s,opacity .3s}
+    .marquee img:hover{filter:none;opacity:1}
+    @keyframes marquee{to{transform:translateX(-50%)}}
+
+    /* Categories */
+    .cat-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:280px;gap:20px}
+    .cat{position:relative;border-radius:var(--radius);overflow:hidden;background:var(--navy);color:#fff;isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end;padding:26px;cursor:pointer;box-shadow:var(--shadow)}
+    .cat.wide{grid-column:span 2}
+    .cat.full{grid-column:1/-1}
+    .cat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+    .cat::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(5,11,26,0) 30%,rgba(5,11,26,.55) 60%,rgba(5,11,26,.92) 100%);transition:background .4s}
+    .cat:hover img{transform:scale(1.07)}
+    .cat:hover::before{background:linear-gradient(180deg,rgba(10,40,100,.15) 0%,rgba(5,11,26,.6) 55%,rgba(5,11,26,.95) 100%)}
+    .cat .tag{position:absolute;top:20px;left:20px;font-size:11.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:6px 12px;border-radius:999px;background:rgba(5,11,26,.55);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(8px)}
+    .cat h3{color:#fff;font-size:22px;margin-bottom:6px}
+    .cat.full h3,.cat.wide h3{font-size:26px}
+    .cat p{font-size:14.5px;color:#c4cfe0;margin:0;max-width:440px}
+    .cat .go{position:absolute;top:18px;right:18px;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--ink);opacity:0;transform:translate(-6px,6px);transition:all .3s}
+    .cat .go svg{width:18px;height:18px;transform:rotate(-45deg)}
+    .cat:hover .go{opacity:1;transform:none}
+    .cat-note{margin-top:28px;text-align:center;color:var(--muted);font-size:15px}
+
+    /* Split sections */
+    .split{display:grid;grid-template-columns:1.05fr 1fr;gap:72px;align-items:center}
+    .split.rev{grid-template-columns:1fr 1.05fr}
+    .split.rev .split-media{order:2}
+    .split-media{position:relative}
+    .split-media .ph{border-radius:24px;overflow:hidden;box-shadow:var(--shadow-lg)}
+    .split-media .ph img{width:100%;aspect-ratio:5/4;object-fit:cover}
+    .float-card{position:absolute;background:#fff;border-radius:16px;padding:16px 20px;box-shadow:var(--shadow-lg);display:flex;align-items:center;gap:14px;font-size:14px}
+    .float-card .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:#e8f1ff;color:var(--accent);flex:none}
+    .float-card .ic svg{width:22px;height:22px}
+    .float-card b{display:block;font-family:var(--font-head);color:var(--ink);font-size:15px}
+    .float-card span{color:var(--muted);font-size:13px}
+    .float-card.bl{left:-28px;bottom:36px}
+    .float-card.tr{right:-24px;top:32px}
+    .live-tag{position:absolute;top:18px;left:18px;background:rgba(5,11,26,.7);color:#fff;font-size:12px;font-weight:600;letter-spacing:.08em;padding:7px 14px;border-radius:999px;display:flex;align-items:center;gap:8px;backdrop-filter:blur(6px)}
+    .live-tag i{width:8px;height:8px;border-radius:50%;background:#ef4444;animation:pulse 1.6s infinite}
+    .split h2{font-size:clamp(30px,3.6vw,44px);margin-top:14px}
+    .split .intro{font-size:18px;color:var(--muted)}
+    .checks{list-style:none;padding:0;margin:28px 0 36px;display:grid;gap:16px}
+    .checks li{display:flex;gap:14px;align-items:flex-start}
+    .checks .ck{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;background:#e8f1ff;color:var(--accent);flex:none;margin-top:1px}
+    .checks .ck svg{width:16px;height:16px}
+    .checks b{color:var(--ink);font-weight:600}
+
+    /* Solutions */
+    .sol-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+    .sol{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px 28px;transition:box-shadow .3s,transform .3s,border-color .3s;overflow:hidden}
+    .sol::after{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,var(--accent),var(--accent-2));transform:scaleX(0);transform-origin:left;transition:transform .4s}
+    .sol:hover{box-shadow:var(--shadow);transform:translateY(-4px);border-color:transparent}
+    .sol:hover::after{transform:scaleX(1)}
+    .icon{width:54px;height:54px;border-radius:15px;display:grid;place-items:center;background:linear-gradient(135deg,#e8f1ff,#dff3ff);color:var(--accent);margin-bottom:22px}
+    .icon svg{width:26px;height:26px}
+    .sol h3{font-size:19px}
+    .sol p{font-size:15px;color:var(--muted);margin:0}
+
+    /* Process */
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;position:relative}
+    .steps::before{content:"";position:absolute;top:27px;left:8%;right:8%;height:2px;background:repeating-linear-gradient(90deg,#c9d6ea 0 8px,transparent 8px 16px)}
+    .step{position:relative;text-align:center;padding:0 8px}
+    .step .num{position:relative;width:56px;height:56px;margin:0 auto 22px;border-radius:50%;display:grid;place-items:center;font-family:var(--font-head);font-weight:700;color:#fff;background:linear-gradient(135deg,#1677ff,#0a5ce0);box-shadow:0 0 0 8px #fff,0 10px 24px rgba(22,119,255,.35)}
+    .section--soft .step .num{box-shadow:0 0 0 8px var(--soft),0 10px 24px rgba(22,119,255,.35)}
+    .step h3{font-size:19px}
+    .step p{font-size:15px;color:var(--muted);margin:0}
+
+    /* Why (dark) */
+    .band{background:var(--bg-dark);color:#b8c4d8;overflow:hidden}
+    .band::before{content:"";position:absolute;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(22,119,255,.22),transparent 65%);top:-260px;right:-200px;pointer-events:none}
+    .band h2,.band h3{color:#fff}
+    .band .section-head p{color:#93a3bf}
+    .band .eyebrow{color:var(--accent-2)}
+    .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,.08);border-radius:24px;overflow:hidden;border:1px solid rgba(255,255,255,.08);position:relative}
+    .why{padding:38px 34px;background:var(--bg-dark);transition:background .3s}
+    .why:hover{background:#0a1530}
+    .why .icon{background:rgba(56,189,248,.1);color:var(--accent-2);border:1px solid rgba(56,189,248,.2)}
+    .why h3{font-size:19px}
+    .why p{font-size:15px;margin:0;color:#8e9db8}
+
+    /* CTA band */
+    .cta-band{position:relative;border-radius:28px;overflow:hidden;color:#fff;padding:80px 64px;isolation:isolate;display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center}
+    .cta-band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+    .cta-band::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,rgba(5,11,26,.95) 0%,rgba(10,40,110,.75) 60%,rgba(22,119,255,.45) 100%)}
+    .cta-band h2{color:#fff;font-size:clamp(28px,3.4vw,42px);margin-bottom:12px}
+    .cta-band p{color:#c4cfe0;font-size:18px;margin:0}
+    .cta-band .actions{display:flex;flex-direction:column;gap:12px;align-items:stretch;max-width:340px;justify-self:end;width:100%}
+    .cta-band .phone-big{font-family:var(--font-head);font-size:28px;font-weight:700;color:#fff;letter-spacing:-.01em;display:flex;align-items:center;gap:12px;margin-bottom:6px}
+    .cta-band .phone-big svg{width:26px;height:26px;color:var(--accent-2)}
+
+    /* FAQ */
+    .faq-wrap{display:grid;grid-template-columns:1fr 1.5fr;gap:72px;align-items:start}
+    .faq{display:grid;gap:14px}
+    .faq details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:0 26px;transition:box-shadow .3s,border-color .3s}
+    .faq details[open]{box-shadow:var(--shadow);border-color:transparent}
+    .faq summary{list-style:none;cursor:pointer;padding:22px 0;font-family:var(--font-head);font-weight:600;color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:16.5px}
+    .faq summary::-webkit-details-marker{display:none}
+    .faq summary::after{content:"+";flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--soft);font-size:20px;line-height:1;color:var(--accent);transition:transform .3s,background .3s}
+    .faq details[open] summary::after{transform:rotate(45deg);background:#e8f1ff}
+    .faq details p{padding-bottom:22px;margin:0;color:var(--muted)}
+
+    /* Contact */
+    .contact-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:28px;align-items:stretch}
+    .form-card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:40px;box-shadow:var(--shadow)}
+    .form-card h3{font-size:22px;margin-bottom:6px}
+    .form-card .sub{color:var(--muted);font-size:15px;margin-bottom:28px}
+    .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .field{display:flex;flex-direction:column;gap:7px}
+    .field.full{grid-column:1/-1}
+    .field label{font-size:13.5px;font-weight:600;color:var(--ink)}
+    .field input,.field select,.field textarea{font:inherit;font-size:15px;padding:13px 16px;border-radius:12px;border:1px solid #d5dce7;background:#fbfcfe;color:var(--ink);transition:border-color .2s,box-shadow .2s,background .2s;width:100%}
+    .field select{appearance:none;background:#fbfcfe url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236b7689' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 14px center/16px;padding-right:40px}
+    .field textarea{min-height:120px;resize:vertical}
+    .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--accent);background:#fff;box-shadow:0 0 0 4px rgba(22,119,255,.12)}
+    .form-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:26px}
+    .form-msg{font-size:14px;color:var(--ok);font-weight:600}
+    .info-col{display:grid;gap:20px;grid-template-rows:auto 1fr}
+    .info-card{background:var(--bg-dark);color:#b8c4d8;border-radius:24px;padding:34px;position:relative;overflow:hidden}
+    .info-card::before{content:"";position:absolute;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(22,119,255,.3),transparent 65%);top:-140px;right:-120px}
+    .info-card h3{color:#fff;font-size:21px;position:relative}
+    .info-list{list-style:none;padding:0;margin:20px 0 26px;display:grid;gap:18px;position:relative}
+    .info-list li{display:flex;gap:14px;align-items:flex-start}
+    .info-list .ic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:rgba(56,189,248,.1);border:1px solid rgba(56,189,248,.2);color:var(--accent-2);flex:none}
+    .info-list .ic svg{width:19px;height:19px}
+    .info-list small{display:block;font-size:11.5px;text-transform:uppercase;letter-spacing:.1em;color:#7d8daa;font-weight:600;margin-bottom:2px}
+    .info-list a,.info-list strong{color:#fff;font-weight:500;line-height:1.5}
+    .info-card .btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:relative}
+    .map{border-radius:24px;overflow:hidden;border:1px solid var(--line);min-height:240px;background:var(--soft)}
+    .map iframe{width:100%;height:100%;min-height:240px;border:0;display:block}
+
+    /* Footer */
+    footer{background:#030814;color:#8e9db8;padding:80px 0 30px;font-size:14.5px}
+    .foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.3fr;gap:40px;margin-bottom:56px}
+    footer h4{color:#fff;font-size:14px;letter-spacing:.04em;margin-bottom:18px}
+    footer ul{list-style:none;padding:0;margin:0;display:grid;gap:11px}
+    footer a{color:#b8c4d8;transition:color .2s}
+    footer a:hover{color:#fff}
+    .foot-about p{margin-top:18px;max-width:340px}
+    .foot-bottom{border-top:1px solid rgba(255,255,255,.07);padding-top:26px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px;color:#6b7a96}
+
+    .mobile-bar{display:none}
+    .wa-float{position:fixed;right:24px;bottom:24px;z-index:55;width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 12px 30px rgba(37,211,102,.45);transition:transform .2s}
+    .wa-float:hover{transform:scale(1.07)}
+    .wa-float svg{width:30px;height:30px}
+
+    .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+    .reveal.in{opacity:1;transform:none}
+    .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+
+    @media (max-width:1100px){
+      .nav-links,.nav-phone{display:none}
+      .hamburger{display:grid}
+      .cat-grid{grid-template-columns:repeat(2,1fr)}
+      .sol-grid{grid-template-columns:repeat(2,1fr)}
+      .steps{grid-template-columns:repeat(2,1fr);row-gap:44px}
+      .steps::before{display:none}
+      .why-grid{grid-template-columns:repeat(2,1fr)}
+      .split,.split.rev{grid-template-columns:1fr;gap:48px}
+      .split.rev .split-media{order:0}
+      .float-card.bl{left:16px}.float-card.tr{right:16px}
+      .cta-band{grid-template-columns:1fr;padding:56px 40px}
+      .cta-band .actions{justify-self:start}
+      .faq-wrap{grid-template-columns:1fr;gap:0}
+      .contact-grid{grid-template-columns:1fr}
+      .foot-grid{grid-template-columns:1fr 1fr}
+      .head-row{flex-direction:column;align-items:flex-start}
     }
-    @media (max-width:520px){
-      .hero-content h2{font-size:22px}
-      .hero-content p{font-size:14px}
-      form .row{grid-template-columns:1fr}
-      input,textarea{font-size:14px}
-      header{height:60px}
-      body{padding-top:60px}
+    @media (max-width:720px){
+      :root{--header-h:66px}
+      .wrap{padding:0 20px}
+      .section{padding:80px 0}
+      .nav-cta .btn-primary{display:none}
+      .brand-tag{display:none}
+      .hero{min-height:auto}
+      .hero .wrap{padding-top:calc(var(--header-h) + 48px);padding-bottom:80px}
+      .hero__bg img{object-position:70% 50%}
+      .hero__bg::after{background:linear-gradient(180deg,rgba(5,11,26,.75) 0%,rgba(5,11,26,.88) 60%,rgba(5,11,26,.97) 100%)}
+      .hero p.lead{font-size:16.5px}
+      .pill{flex-wrap:wrap;border-radius:16px;font-size:12.5px}
+      .hero .cta .btn{flex:1 1 100%}
+      .hero-stats{grid-template-columns:repeat(3,1fr);margin-top:44px}
+      .hero-stats div{padding-right:12px;margin-right:12px}
+      .hero-stats b{font-size:20px}
+      .hero-stats span{font-size:12px;display:block;line-height:1.4}
+      .scroll-cue{display:none}
+      .brands-inner{flex-direction:column;gap:22px}
+      .brands-label{max-width:none;text-align:center}
+      .marquee{width:100%}
+      .marquee-track{gap:48px}
+      .marquee img{height:32px}
+      .cat-grid{grid-template-columns:1fr;grid-auto-rows:240px}
+      .cat.wide{grid-column:auto}
+      .sol-grid,.steps,.why-grid{grid-template-columns:1fr}
+      .float-card{display:none}
+      .cta-band{padding:44px 26px;border-radius:22px}
+      .cta-band .actions{max-width:none}
+      .form-card,.info-card{padding:26px}
+      .form-grid{grid-template-columns:1fr}
+      .foot-grid{grid-template-columns:1fr}
+      body{padding-bottom:74px}
+      .wa-float{display:none}
+      .mobile-bar{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(5,11,26,.94);backdrop-filter:blur(10px);border-top:1px solid rgba(255,255,255,.08)}
+      .mobile-bar .btn{padding:12px 8px;font-size:14px}
+      .mobile-bar .btn-ghost{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.15);color:#fff}
     }
-    @media (prefers-reduced-motion: reduce){
-      .hero__bg{transition:none!important}
+    @media (prefers-reduced-motion:reduce){
+      html{scroll-behavior:auto}
+      .reveal{opacity:1;transform:none;transition:none}
+      .marquee-track,.hero__bg img,.live-tag i,.pill .dot i,.scroll-cue::after{animation:none}
     }
   </style>
 </head>
 <body>
-  <header class="wrap">
-    <div class="nav">
-      <div class="brand">
-        <div class="logo">AI</div>
-        <div>
-          <h1 style="margin:0;font-size:16px;">Aaruhi Informatics</h1>
-          <div style="font-size:12px;color:#6b7280">Security • Surveillance • Service</div>
-        </div>
-      </div>
-      <nav class="nav-links">
-        <a href="#brands">Brands</a>
-        <a href="#about">About</a>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></symbol>
+    <symbol id="i-store" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h18l-1.5-5h-15z"/><path d="M4 9v11h16V9"/><path d="M9 20v-6h6v6"/></symbol>
+    <symbol id="i-office" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M12 6h.01M16 6h.01M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01"/></symbol>
+    <symbol id="i-factory" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20V9l6 4V9l6 4V4h6v16z"/><path d="M2 20h20"/></symbol>
+    <symbol id="i-badge" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13.5 17 22l-5-3-5 3 1.5-8.5"/></symbol>
+    <symbol id="i-tool" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0 5 5L22 14l-8 8-2.3-2.3a4 4 0 0 0-5-5L2 10l8-8z"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8z"/><circle cx="7" cy="7" r="1.5"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></symbol>
+    <symbol id="i-mobile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></symbol>
+    <symbol id="i-cam" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h13l4 4-4 4H3z"/><path d="M7 15v4H4M20 11h1"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></symbol>
+  </svg>
+
+  <!-- Header -->
+  <header class="site" id="siteHeader">
+    <div class="wrap nav">
+      <a href="#home" class="brand" aria-label="Aaruhi Informatics home">
+        <span class="logo"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="7" stroke="#38bdf8" stroke-width="2.4"/><circle cx="12" cy="12" r="2.6" fill="#fff"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2" stroke="#7dd3fc" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+        <span><span class="brand-name">Aaruhi Informatics</span><br><span class="brand-tag">SECURITY · SURVEILLANCE · SERVICE</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#products">Products</a>
+        <a href="#solutions">Solutions</a>
+        <a href="#process">Process</a>
+        <a href="#why">Why us</a>
+        <a href="#faq">FAQ</a>
         <a href="#contact">Contact</a>
       </nav>
-      <button class="hamburger" aria-label="Menu">☰</button>
+      <div class="nav-cta">
+        <a class="nav-phone" href="tel:+919555939791"><span class="ic"><svg><use href="#i-phone"/></svg></span><span><small>Call us</small>+91 95559 39791</span></a>
+        <a class="btn btn-primary btn-sm" href="#contact">Get a quote</a>
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><svg><use href="#i-menu"/></svg></button>
+      </div>
     </div>
-    <div class="mobile-menu">
-      <a href="#brands" onclick="toggleMenu()">Brands</a>
-      <a href="#about" onclick="toggleMenu()">About</a>
-      <a href="#contact" onclick="toggleMenu()">Contact</a>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#products">Products</a>
+      <a href="#solutions">Solutions</a>
+      <a href="#process">Process</a>
+      <a href="#why">Why us</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+      <a class="btn btn-primary" href="#contact">Get a free quote</a>
     </div>
   </header>
-  <!-- HERO -->
+
+  <!-- Hero -->
   <section class="hero" id="home">
-    <div class="hero__bg" id="heroBg">
-      <img id="heroImg" src="assets/hero-1024.jpg" srcset="assets/hero-480.jpg 480w, assets/hero-768.jpg 768w, assets/hero-1024.jpg 1024w, assets/hero-1600.jpg 1600w, assets/hero-2400.jpg 2400w" sizes="(max-width:520px) 100vw, (max-width:980px) 100vw, 1100px" alt="CCTV hero" loading="eager">
+    <div class="hero__bg">
+      <img src="assets/photo-29866272-1920.jpg"
+           srcset="assets/photo-29866272-800.jpg 800w, assets/photo-29866272-1280.jpg 1280w, assets/photo-29866272-1920.jpg 1920w, assets/photo-29866272-2600.jpg 2600w"
+           sizes="100vw" alt="" fetchpriority="high">
     </div>
-    <div class="hero__overlay"></div>
-    <div class="hero-content">
-      <h2>Protect what matters — reliable CCTV solutions for every site</h2>
-      <p>We design, install and maintain CCTV systems for homes, retail, offices and industrial sites. Quick site surveys, certified installers and warranty-backed support. Request a quote or schedule a complimentary site survey.</p>
-      <div class="cta">
-        <button class="btn btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Request a Quote</button>
-        <button class="btn btn-ghost" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Free site survey</button>
+    <div class="grid-lines"></div>
+    <div class="wrap">
+      <div class="hero-content">
+        <span class="pill"><span class="dot"><i></i>24×7</span> CCTV supply, installation &amp; maintenance · New Delhi</span>
+        <h1>Smart surveillance that <em>never blinks.</em></h1>
+        <p class="lead">Genuine CCTV cameras, recorders and storage from the world's leading brands — expertly designed, installed and maintained for homes and businesses across Delhi NCR.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#contact">Book a free site survey <svg class="arr"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-glass" href="#products">Explore products</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>5</b><span>Leading brands</span></div>
+          <div><b>Free</b><span>Site survey &amp; quote</span></div>
+          <div><b>AMC</b><span>Maintenance plans</span></div>
+        </div>
+      </div>
+    </div>
+    <span class="scroll-cue" aria-hidden="true"></span>
+  </section>
+
+  <!-- Brands -->
+  <section class="brands" aria-label="Brands we supply">
+    <div class="wrap brands-inner">
+      <div class="brands-label">Authorised brands we supply &amp; install</div>
+      <div class="marquee">
+        <div class="marquee-track">
+          <img src="assets/hikvision-trim@2x.png" alt="Hikvision"><img src="assets/dahua@2x.png" alt="Dahua"><img src="assets/cpplus-trim@2x.png" alt="CP Plus"><img src="assets/axis@2x.png" alt="Axis Communications"><img src="assets/sony@2x.png" alt="Sony" style="height:26px">
+          <img src="assets/hikvision-trim@2x.png" alt="" aria-hidden="true"><img src="assets/dahua@2x.png" alt="" aria-hidden="true"><img src="assets/cpplus-trim@2x.png" alt="" aria-hidden="true"><img src="assets/axis@2x.png" alt="" aria-hidden="true"><img src="assets/sony@2x.png" alt="" aria-hidden="true" style="height:26px">
+        </div>
       </div>
     </div>
   </section>
-  <main class="wrap">
-    <section id="brands">
-      <h3 class="section-title">Brands we recommend</h3>
-      <div class="brands">
-        <div class="brand-pill"><img src="assets/hikvision.png" srcset="assets/hikvision.png 1x, assets/hikvision@2x.png 2x" alt="Hikvision" loading="lazy"></div>
-        <div class="brand-pill"><img src="assets/dahua.png" srcset="assets/dahua.png 1x, assets/dahua@2x.png 2x" alt="Dahua" loading="lazy"></div>
-        <div class="brand-pill"><img src="assets/axis.png" srcset="assets/axis.png 1x, assets/axis@2x.png 2x" alt="Axis" loading="lazy"></div>
-        <div class="brand-pill"><img src="assets/sony.png" srcset="assets/sony.png 1x, assets/sony@2x.png 2x" alt="Sony" loading="lazy"></div>
-        <div class="brand-pill"><img src="assets/cpplus.png" srcset="assets/cpplus.png 1x, assets/cpplus@2x.png 2x" alt="CP Plus" loading="lazy"></div>
-      </div>
-    </section>
-    <section id="about">
-      <h3 class="section-title">Aaruhi Informatics</h3>
-      <div class="about-card">
-        <p><strong>Aaruhi Informatics</strong> is a specialist CCTV systems provider offering end-to-end services: consultation, equipment supply, professional installation and ongoing maintenance. We work with businesses and homeowners to design systems that balance coverage, image quality and budget.</p>
-      </div>
-    </section>
-    <section id="contact">
-      <h3 class="section-title">Contact us — Request a quote</h3>
-      <p class="lead">Tell us a little about your site (indoor/outdoor, number of cameras, budget). We'll respond with a recommended system and estimated cost.</p>
-      <div class="contact-grid">
-        <div>
-          <form id="contactForm" onsubmit="handleContact(event)">
-            <div class="row"><input id="name" placeholder="Your name" required><input id="phone" placeholder="Phone"></div>
-            <div style="margin-top:12px"><input id="email" type="email" placeholder="Email" required></div>
-            <div style="margin-top:12px"><textarea id="message" placeholder="Site details: indoor/outdoor, area, number of cameras, budget"></textarea></div>
-            <div style="margin-top:12px;display:flex;gap:12px;flex-wrap:wrap"><button class="btn btn-primary" type="submit">Send request</button><button type="button" class="btn btn-ghost" onclick="clearForm()">Clear</button></div>
-            <div id="formMsg" style="margin-top:12px;color:var(--muted)"></div>
-          </form>
+
+  <!-- Products / Categories -->
+  <section class="section" id="products">
+    <div class="wrap">
+      <div class="head-row">
+        <div class="section-head reveal">
+          <span class="eyebrow">What we offer</span>
+          <h2>Everything for a complete<br>security system</h2>
         </div>
-        <aside class="about-card">
-          <h4>Contact details</h4>
-          <p><strong>Aaruhi Informatics</strong></p>
-          <p>Email: <a href="mailto:info@aaruhi.com">info@aaruhi.com</a></p>
-          <p>Phone: +91-XXXXXXXXXX</p>
-        </aside>
+        <p class="reveal d1" style="max-width:420px;color:var(--muted);font-size:17px;margin:0">From cameras to cabling — one trusted source for every component, matched to your site and budget.</p>
       </div>
-    </section>
-  </main>
+
+      <div class="cat-grid">
+        <a class="cat reveal" href="#contact" data-product="Dome cameras">
+          <img loading="lazy" src="assets/photo-7508684-900.jpg" alt="White dome CCTV camera on a ceiling">
+          <span class="tag">Indoor</span><span class="go"><svg><use href="#i-arrow"/></svg></span>
+          <h3>Dome Cameras</h3><p>Discreet, vandal-resistant cameras with IR night vision.</p>
+        </a>
+        <a class="cat wide reveal d1" href="#contact" data-product="Bullet cameras">
+          <img loading="lazy" src="assets/photo-10143239-1200.jpg" alt="Bullet CCTV cameras mounted on a building">
+          <span class="tag">Outdoor</span><span class="go"><svg><use href="#i-arrow"/></svg></span>
+          <h3>Bullet Cameras</h3><p>Weather-proof, long-range cameras for gates, parking and perimeters — a visible deterrent day and night.</p>
+        </a>
+        <a class="cat reveal d2" href="#contact" data-product="PTZ cameras">
+          <img loading="lazy" src="assets/photo-41070991-700.jpg" alt="PTZ speed dome camera">
+          <span class="tag">Large areas</span><span class="go"><svg><use href="#i-arrow"/></svg></span>
+          <h3>PTZ Cameras</h3><p>Pan, tilt &amp; optical zoom for yards and campuses.</p>
+        </a>
+        <a class="cat reveal" href="#contact" data-product="Turret / eyeball cameras">
+          <img loading="lazy" src="assets/photo-7364948-700.jpg" alt="Turret CCTV camera mounted on ceiling">
+          <span class="tag">Versatile</span><span class="go"><svg><use href="#i-arrow"/></svg></span>
+          <h3>Turret Cameras</h3><p>Sharp images, glare-free night vision.</p>
+        </a>
+        <a class="cat reveal d1" href="#contact" data-product="Wi-Fi / smart home cameras">
+          <img loading="lazy" src="assets/photo-22307556-700.jpg" alt="Wi-Fi smart home camera with smartphone">
+          <span class="tag">Smart home</span><span class="go"><svg><use href="#i-arrow"/></svg></span>
+          <h3>Wi-Fi Cameras</h3><p>Wireless, app-controlled with two-way talk.</p>
+        </a>
+        <a class="cat wide reveal" href="#contact" data-product="NVR / DVR recorders">
+          <img loading="lazy" src="assets/photo-5380792-1200.jpg" alt="Surveillance monitoring screens">
+          <span class="tag">Recording</span><span class="go"><svg><use href="#i-arrow"/></svg></span>
+          <h3>NVR / DVR Recorders &amp; Monitors</h3><p>4 to 64-channel recorders with H.265 compression, remote playback and multi-screen monitoring.</p>
+        </a>
+        <a class="cat reveal d1" href="#contact" data-product="Surveillance hard disks">
+          <img loading="lazy" src="assets/photo-32892856-700.jpg" alt="Surveillance hard disk drive">
+          <span class="tag">Storage</span><span class="go"><svg><use href="#i-arrow"/></svg></span>
+          <h3>Surveillance HDDs</h3><p>24×7-rated drives from 1 TB to 18 TB.</p>
+        </a>
+        <a class="cat reveal d2" href="#contact" data-product="PoE switches">
+          <img loading="lazy" src="assets/photo-32698413-700.jpg" alt="PoE network switch">
+          <span class="tag">Networking</span><span class="go"><svg><use href="#i-arrow"/></svg></span>
+          <h3>PoE Switches</h3><p>Power &amp; data over a single cable.</p>
+        </a>
+        <a class="cat wide reveal" href="#contact" data-product="Cables, racks & accessories">
+          <img loading="lazy" src="assets/photo-2881229-1200.jpg" alt="Network rack with cables">
+          <span class="tag">Accessories</span><span class="go"><svg><use href="#i-arrow"/></svg></span>
+          <h3>Cables, Racks &amp; Accessories</h3><p>CAT6 &amp; coaxial cable, connectors, SMPS power supplies, junction boxes, racks and UPS.</p>
+        </a>
+        <a class="cat full reveal" href="#contact" data-product="Installation & AMC">
+          <img loading="lazy" src="assets/photo-41346492-1200.jpg" alt="Technicians installing security equipment">
+          <span class="tag">Service</span><span class="go"><svg><use href="#i-arrow"/></svg></span>
+          <h3>Installation &amp; AMC</h3><p>Professional installation, configuration, repairs and annual maintenance contracts.</p>
+        </a>
+      </div>
+      <p class="cat-note">Available in Hikvision, Dahua, CP Plus, Axis and Sony. Ask us for exact models and best prices.</p>
+    </div>
+  </section>
+
+  <!-- Monitoring split -->
+  <section class="section section--soft">
+    <div class="wrap split">
+      <div class="split-media reveal">
+        <div class="ph"><img loading="lazy" src="assets/photo-30692441-1200.jpg" srcset="assets/photo-30692441-700.jpg 700w, assets/photo-30692441-1200.jpg 1200w" sizes="(max-width:1100px) 100vw, 600px" alt="Security operator monitoring live CCTV screens"></div>
+        <span class="live-tag"><i></i> LIVE MONITORING</span>
+        <div class="float-card bl"><span class="ic"><svg><use href="#i-mobile"/></svg></span><span><b>View on your phone</b><span>Live &amp; playback, anywhere</span></span></div>
+      </div>
+      <div class="reveal d1">
+        <span class="eyebrow">End-to-end service</span>
+        <h2>From a single camera to a full control room</h2>
+        <p class="intro">Whether it's a 4-camera kit for your home or a multi-site network for your business, we handle everything — consultation, supply, installation and maintenance.</p>
+        <ul class="checks">
+          <li><span class="ck"><svg><use href="#i-check"/></svg></span><span><b>Mobile &amp; remote viewing</b> — watch live and recorded footage from anywhere.</span></li>
+          <li><span class="ck"><svg><use href="#i-check"/></svg></span><span><b>Neat, concealed wiring</b> — labelled, tested and built to last.</span></li>
+          <li><span class="ck"><svg><use href="#i-check"/></svg></span><span><b>Right-sized storage</b> — recording days planned to your needs.</span></li>
+          <li><span class="ck"><svg><use href="#i-check"/></svg></span><span><b>Annual maintenance (AMC)</b> — regular health checks so it works when it matters.</span></li>
+        </ul>
+        <a class="btn btn-primary" href="#contact">Talk to an expert <svg class="arr"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Solutions -->
+  <section class="section" id="solutions">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Solutions</span>
+        <h2>Designed around your site</h2>
+        <p>We balance coverage, image quality and budget — so you get the right system, not just more cameras.</p>
+      </div>
+      <div class="sol-grid">
+        <div class="sol reveal"><div class="icon"><svg><use href="#i-home"/></svg></div><h3>Homes &amp; Villas</h3><p>Entrances, parking and perimeters covered — with live view on your phone.</p></div>
+        <div class="sol reveal d1"><div class="icon"><svg><use href="#i-store"/></svg></div><h3>Retail &amp; Showrooms</h3><p>Billing counters, aisles and stockrooms monitored to reduce loss.</p></div>
+        <div class="sol reveal d2"><div class="icon"><svg><use href="#i-office"/></svg></div><h3>Offices &amp; Institutions</h3><p>Scalable IP systems for schools, hospitals and corporate offices.</p></div>
+        <div class="sol reveal d3"><div class="icon"><svg><use href="#i-factory"/></svg></div><h3>Industrial &amp; Warehouses</h3><p>Rugged, long-range and PTZ cameras for yards, gates and floors.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="section section--soft" id="process">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <span class="eyebrow">How we work</span>
+        <h2>Simple, transparent, hassle-free</h2>
+        <p>Four clear steps from your first call to a fully working system.</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><div class="num">01</div><h3>Consultation</h3><p>Share your site, concerns and budget — by phone, WhatsApp or the form.</p></div>
+        <div class="step reveal d1"><div class="num">02</div><h3>Free site survey</h3><p>We visit, plan camera positions and send a clear, itemised quotation.</p></div>
+        <div class="step reveal d2"><div class="num">03</div><h3>Installation</h3><p>Certified technicians install, configure and set up mobile viewing.</p></div>
+        <div class="step reveal d3"><div class="num">04</div><h3>Support &amp; AMC</h3><p>Warranty handling, quick service visits and annual maintenance.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why us -->
+  <section class="section band" id="why">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Why Aaruhi</span>
+        <h2>A security partner you can rely on</h2>
+        <p>We stand behind every product we sell and every system we install.</p>
+      </div>
+      <div class="why-grid reveal">
+        <div class="why"><div class="icon"><svg><use href="#i-shield"/></svg></div><h3>100% genuine products</h3><p>Sourced through authorised channels with full manufacturer warranty.</p></div>
+        <div class="why"><div class="icon"><svg><use href="#i-layers"/></svg></div><h3>Multi-brand expertise</h3><p>Unbiased advice across five leading brands to match your needs.</p></div>
+        <div class="why"><div class="icon"><svg><use href="#i-badge"/></svg></div><h3>Certified installers</h3><p>Trained technicians following best practice for placement and wiring.</p></div>
+        <div class="why"><div class="icon"><svg><use href="#i-tag"/></svg></div><h3>Transparent pricing</h3><p>Itemised quotations — no hidden charges, no unnecessary upsells.</p></div>
+        <div class="why"><div class="icon"><svg><use href="#i-tool"/></svg></div><h3>Fast service</h3><p>Quick response for repairs, relocations and system upgrades.</p></div>
+        <div class="why"><div class="icon"><svg><use href="#i-box"/></svg></div><h3>One-stop shop</h3><p>Cameras, recorders, storage, networking and accessories in one place.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA band -->
+  <section class="section" style="padding-bottom:0">
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <img loading="lazy" src="assets/photo-37201306-1600.jpg" alt="">
+        <div>
+          <span class="eyebrow" style="color:var(--accent-2)">Free site survey</span>
+          <h2 style="margin-top:14px">Ready to secure your home or business?</h2>
+          <p>Get expert advice and a no-obligation quotation — usually within one working day.</p>
+        </div>
+        <div class="actions">
+          <a class="phone-big" href="tel:+919555939791"><svg><use href="#i-phone"/></svg>+91 95559 39791</a>
+          <a class="btn btn-primary" href="#contact">Request a quote <svg class="arr"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-wa" href="https://wa.me/919555939791" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg> Chat on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap faq-wrap">
+      <div class="section-head reveal" style="position:sticky;top:120px">
+        <span class="eyebrow">FAQ</span>
+        <h2>Questions customers often ask</h2>
+        <p>Can't find your answer? Call or WhatsApp us — we're happy to help.</p>
+      </div>
+      <div class="faq reveal d1">
+        <details open><summary>Which brand should I choose?</summary><p>It depends on your site and budget. CP Plus, Hikvision and Dahua offer excellent value for homes and shops; Axis and Sony suit enterprise and specialised needs. We'll recommend the best fit during the free survey.</p></details>
+        <details><summary>What's the difference between dome and bullet cameras?</summary><p>Dome cameras are compact and discreet — ideal indoors and under ceilings. Bullet cameras are more visible, act as a deterrent and usually offer longer range, making them ideal for outdoor walls and gates.</p></details>
+        <details><summary>Can I watch my cameras on my mobile phone?</summary><p>Yes. Every system we install is configured for live and playback viewing on your phone, and we set it up for you during installation.</p></details>
+        <details><summary>How many days of recording will I get?</summary><p>That depends on the number of cameras, resolution and hard-disk size. We size storage to your requirement — commonly 15 to 30 days.</p></details>
+        <details><summary>Do you provide warranty and maintenance?</summary><p>All products carry the manufacturer's warranty and we handle claims for you. We also offer annual maintenance contracts (AMC) for regular health checks.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section section--soft" id="contact">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Get in touch</span>
+        <h2>Request a quote or free site survey</h2>
+        <p>Share a few details and we'll respond with a recommended system and estimated cost.</p>
+      </div>
+      <div class="contact-grid">
+        <form class="form-card reveal" id="contactForm" novalidate>
+          <h3>Tell us about your site</h3>
+          <p class="sub">Fields marked * are required.</p>
+          <div class="form-grid">
+            <div class="field"><label for="name">Full name *</label><input id="name" name="name" autocomplete="name" required placeholder="Your name"></div>
+            <div class="field"><label for="phone">Phone *</label><input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="+91"></div>
+            <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com"></div>
+            <div class="field"><label for="product">Interested in</label>
+              <select id="product" name="product"><option>Complete CCTV system</option><option>Dome cameras</option><option>Bullet cameras</option><option>PTZ cameras</option><option>Turret / eyeball cameras</option><option>Wi-Fi / smart home cameras</option><option>NVR / DVR recorders</option><option>Surveillance hard disks</option><option>PoE switches</option><option>Cables, racks &amp; accessories</option><option>Installation &amp; AMC</option></select>
+            </div>
+            <div class="field"><label for="siteType">Site type</label>
+              <select id="siteType" name="siteType"><option>Home / Villa</option><option>Shop / Showroom</option><option>Office</option><option>School / Hospital</option><option>Factory / Warehouse</option><option>Other</option></select>
+            </div>
+            <div class="field"><label for="cams">Number of cameras</label>
+              <select id="cams" name="cams"><option>Not sure</option><option>1 – 4</option><option>5 – 8</option><option>9 – 16</option><option>17 – 32</option><option>32+</option></select>
+            </div>
+            <div class="field full"><label for="brandPref">Preferred brand</label>
+              <select id="brandPref" name="brandPref"><option>No preference</option><option>Hikvision</option><option>Dahua</option><option>CP Plus</option><option>Axis</option><option>Sony</option></select>
+            </div>
+            <div class="field full"><label for="message">Requirements</label><textarea id="message" name="message" placeholder="Indoor/outdoor, area to cover, night vision, audio, remote viewing, budget…"></textarea></div>
+          </div>
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Send request <svg class="arr"><use href="#i-arrow"/></svg></button>
+            <button class="btn btn-ghost" type="reset">Clear</button>
+            <span class="form-msg" id="formMsg" role="status"></span>
+          </div>
+        </form>
+
+        <div class="info-col reveal d1">
+          <aside class="info-card">
+            <h3>Contact details</h3>
+            <ul class="info-list">
+              <li><span class="ic"><svg><use href="#i-phone"/></svg></span><span><small>Phone / WhatsApp</small><a href="tel:+919555939791">+91 95559 39791</a></span></li>
+              <li><span class="ic"><svg><use href="#i-mail"/></svg></span><span><small>Email</small><a href="mailto:info@aaruhi.com">info@aaruhi.com</a></span></li>
+              <li><span class="ic"><svg><use href="#i-pin"/></svg></span><span><small>Address</small><strong>E-440, Hari Nagar Ext. Part-2, Jaitpur, Badarpur, New Delhi – 110044</strong></span></li>
+              <li><span class="ic"><svg><use href="#i-clock"/></svg></span><span><small>Hours</small><strong>Mon–Sat, 9:30 AM – 7:00 PM</strong></span></li>
+            </ul>
+            <div class="btns">
+              <a class="btn btn-glass btn-sm" href="tel:+919555939791"><svg><use href="#i-phone"/></svg> Call</a>
+              <a class="btn btn-wa btn-sm" href="https://wa.me/919555939791" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg> WhatsApp</a>
+            </div>
+          </aside>
+          <div class="map">
+            <iframe title="Map: Hari Nagar Extension Part 2, Jaitpur, New Delhi" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=Hari%20Nagar%20Extension%20Part%202%2C%20Jaitpur%2C%20Badarpur%2C%20New%20Delhi%20110044&z=15&output=embed"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
   <footer>
-    <div class="wrap"><div>&copy; <strong>Aaruhi Informatics</strong> — All rights reserved</div></div>
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-about">
+          <a href="#home" class="brand">
+            <span class="logo"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="7" stroke="#38bdf8" stroke-width="2.4"/><circle cx="12" cy="12" r="2.6" fill="#fff"/></svg></span>
+            <span class="brand-name">Aaruhi Informatics</span>
+          </a>
+          <p>Specialist CCTV systems provider — consultation, equipment supply, professional installation and ongoing maintenance for homes and businesses across Delhi NCR.</p>
+        </div>
+        <div><h4>Products</h4><ul>
+          <li><a href="#products">Dome &amp; Turret cameras</a></li>
+          <li><a href="#products">Bullet &amp; PTZ cameras</a></li>
+          <li><a href="#products">Wi-Fi cameras</a></li>
+          <li><a href="#products">NVR / DVR &amp; storage</a></li>
+          <li><a href="#products">Networking &amp; accessories</a></li>
+        </ul></div>
+        <div><h4>Company</h4><ul>
+          <li><a href="#solutions">Solutions</a></li>
+          <li><a href="#process">How we work</a></li>
+          <li><a href="#why">Why us</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul></div>
+        <div><h4>Visit us</h4><ul>
+          <li>E-440, Hari Nagar Ext. Part-2,<br>Jaitpur, Badarpur,<br>New Delhi – 110044</li>
+          <li><a href="tel:+919555939791">+91 95559 39791</a></li>
+          <li><a href="mailto:info@aaruhi.com">info@aaruhi.com</a></li>
+        </ul></div>
+      </div>
+      <div class="foot-bottom">
+        <span>&copy; <span id="year"></span> Aaruhi Informatics. All rights reserved.</span>
+        <span>Brand names and logos are trademarks of their respective owners.</span>
+      </div>
+    </div>
   </footer>
+
+  <a class="wa-float" href="https://wa.me/919555939791" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg><use href="#i-wa"/></svg></a>
+
+  <div class="mobile-bar">
+    <a class="btn btn-ghost" href="tel:+919555939791"><svg><use href="#i-phone"/></svg> Call</a>
+    <a class="btn btn-wa" href="https://wa.me/919555939791" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg> WhatsApp</a>
+    <a class="btn btn-primary" href="#contact">Quote</a>
+  </div>
+
   <script>
-    function toggleMenu(){const menu=document.querySelector('.mobile-menu');if(menu){menu.classList.toggle('show');menu.style.display=menu.classList.contains('show')?'block':'none';}}
-    (function(){const heroBg=document.getElementById('heroBg');if(!heroBg)return;const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;if(reduce)return;function onScroll(){const scrolled=window.scrollY;const translate=Math.round(scrolled*0.18);const opacity=Math.max(0.45,1-scrolled/1200);heroBg.style.transform=`translateY(${translate}px)`;heroBg.style.opacity=opacity;}let ticking=false;window.addEventListener('scroll',()=>{if(!ticking){window.requestAnimationFrame(()=>{onScroll();ticking=false;});ticking=true;}},{passive:true});})(); 
-    function handleContact(e){e.preventDefault();const name=document.getElementById('name').value;const email=document.getElementById('email').value;const message=document.getElementById('message').value;const subject=encodeURIComponent('Quote request from '+name);const body=encodeURIComponent('Email: '+email+'\n\nMessage:\n'+message);document.getElementById('formMsg').textContent='Opening your email client to send the request...';window.location.href=`mailto:info@aaruhi.com?subject=${subject}&body=${body}`;} function clearForm(){document.getElementById('contactForm').reset();document.getElementById('formMsg').textContent='';}
-  
-// attach hamburger listener
-document.addEventListener('DOMContentLoaded', function(){ const hamb = document.querySelector('.hamburger'); if(hamb) hamb.addEventListener('click', toggleMenu); });
-</script>
+  (function(){
+    // Header style on scroll
+    var header = document.getElementById('siteHeader');
+    function onScroll(){ header.classList.toggle('scrolled', window.scrollY > 30); }
+    window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+    // Mobile menu
+    var hamb = document.getElementById('hamburger'), menu = document.getElementById('mobileMenu');
+    hamb.addEventListener('click', function(){ var open = menu.classList.toggle('open'); hamb.setAttribute('aria-expanded', open); header.classList.add('scrolled'); });
+    menu.addEventListener('click', function(e){ if(e.target.closest('a')){ menu.classList.remove('open'); hamb.setAttribute('aria-expanded','false'); } });
+
+    // Category tile -> preselect product in form
+    var productSel = document.getElementById('product');
+    document.querySelectorAll('.cat[data-product]').forEach(function(tile){
+      tile.addEventListener('click', function(){
+        var want = tile.dataset.product;
+        for (var i=0;i<productSel.options.length;i++){ if(productSel.options[i].text === want){ productSel.selectedIndex = i; break; } }
+        setTimeout(function(){ document.getElementById('name').focus({preventScroll:true}); }, 600);
+      });
+    });
+
+    // Reveal on scroll
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function(entries){ entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } }); }, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+      document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+    } else { document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); }); }
+
+    // Contact form -> opens email app
+    var form = document.getElementById('contactForm'), msg = document.getElementById('formMsg');
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var f = form.elements, name = f['name'].value.trim(), phone = f['phone'].value.trim();
+      if(!name || !phone){ msg.style.color='#dc2626'; msg.textContent='Please enter your name and phone number.'; (name?f['phone']:f['name']).focus(); return; }
+      var body = 'Name: '+name+'\nPhone: '+phone+'\nEmail: '+f['email'].value+'\nInterested in: '+f['product'].value+'\nSite type: '+f['siteType'].value+'\nCameras: '+f['cams'].value+'\nPreferred brand: '+f['brandPref'].value+'\n\nRequirements:\n'+f['message'].value;
+      msg.style.color=''; msg.textContent='Opening your email app to send the request…';
+      window.location.href = 'mailto:info@aaruhi.com?subject='+encodeURIComponent('Quote request from '+name)+'&body='+encodeURIComponent(body);
+    });
+    form.addEventListener('reset', function(){ msg.textContent=''; });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+  })();
+  </script>
 </body>
 </html>
